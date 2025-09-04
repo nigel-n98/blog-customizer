@@ -177,3 +177,11 @@ export const defaultArticleState = {
 };
 
 export type ArticleStateType = typeof defaultArticleState;
+
+export type AppStateProprs = {
+	backgroundColor: OptionType;
+	contentWidth: OptionType;
+	fontColor: OptionType;
+	fontFamilyOption: OptionType;
+	fontSizeOption: OptionType;
+};
